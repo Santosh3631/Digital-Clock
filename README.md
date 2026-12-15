@@ -39,6 +39,6 @@ Contributions are welcome! 🎉
 This project is licensed under the MIT License. 📜
 
 ## 👨‍💻 Author
-Made with ❤️ by [Santosh Kumar]
+Made with ❤️ by Santosh Kumar
 
 ⭐ If you like this project, don't forget to give it a star!
